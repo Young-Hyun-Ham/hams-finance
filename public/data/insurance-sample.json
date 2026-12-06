@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "claims": [], "assessments": [], "payments": [], "claimEvents": [],
+  "revision": 0,
+  "products": [{"id":"product-demo","code":"DEMO","version":1,"name":"가상 재산보험","start":"2026-01-01","end":"2030-01-01","status":"active","coverages":[{"id":"coverage-demo","required":true}]}],
+  "coverages": [{"id":"coverage-demo","code":"PROPERTY","version":1,"name":"재산 손해","start":"2026-01-01","end":"2030-01-01","status":"active","limit":100000000,"deductible":0}],
+  "rates": [{"id":"rate-demo","code":"PROPERTY-BASE","version":1,"name":"기본 요율","start":"2026-01-01","end":"2030-01-01","status":"active","product":"product-demo","coverage":"coverage-demo","basisPoints":100}],
+  "contracts": [],
+  "targets": [],
+  "settlements": [],
+  "accounting": [],
+  "history": []
+}

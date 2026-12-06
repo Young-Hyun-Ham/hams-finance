@@ -1,0 +1,17 @@
+{
+  "currency": "KRW",
+  "periods": ["2026-10", "2026-11"],
+  "departments": [
+    { "id": "FIN", "name": "재무운영" },
+    { "id": "OPS", "name": "보험영업" }
+  ],
+  "budgets": [
+    { "period": "2026-11", "departmentId": "FIN", "amount": 12000000 },
+    { "period": "2026-11", "departmentId": "OPS", "amount": 8000000 }
+  ],
+  "expenses": [
+    { "id": "EXP-001", "postingDate": "2026-11-04", "departmentId": "FIN", "account": "보험 계약 시스템 운영비", "description": "보험 계약 시스템 월간 운영", "amount": 3200000 },
+    { "id": "EXP-002", "postingDate": "2026-11-13", "departmentId": "FIN", "account": "보험상품 교육비", "description": "보험상품 교육 운영", "amount": 1800000 },
+    { "id": "EXP-003", "postingDate": "2026-11-17", "departmentId": "OPS", "account": "보험 모집 수수료", "description": "가상 재산보험 모집 수수료", "amount": 4000000 }
+  ]
+}
